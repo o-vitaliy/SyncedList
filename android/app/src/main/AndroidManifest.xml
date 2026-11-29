@@ -34,6 +34,12 @@
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+            <!-- app_links handles share links (initDeepLinks in app.dart). Flutter's
+                 own deep linking would also push /link?... as a route that no
+                 route handles. -->
+            <meta-data
+                android:name="flutter_deeplinking_enabled"
+                android:value="false" />
             <!-- List-share links: https://syncedlist.web.app/link?id=...&name=... -->
             <intent-filter android:autoVerify="true">
                 <action android:name="android.intent.action.VIEW" />
