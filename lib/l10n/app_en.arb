@@ -9,14 +9,7 @@
       }
     }
   },
-  "loginToAddList": "{name} has been shared with you. Login to view it.",
-  "@loginToAddList": {
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    }
-  },
+  "loginToAddList": "A list has been shared with you. Log in to view it.",
   "emptyListInfo1": "You don't have any shopping list yet.",
   "rename": "Rename",
   "deleteItemConfirm": "Are sure you want to delete this item?",

@@ -18,9 +18,8 @@ class AppLocalizationsPt extends AppLocalizations {
   }
 
   @override
-  String loginToAddList(String name) {
-    return '$name foi compartilhada com você. Entre para ver.';
-  }
+  String get loginToAddList =>
+      'Uma lista foi compartilhada com você. Entre para ver.';
 
   @override
   String get emptyListInfo1 => 'Você ainda não tem nenhuma lista de compras.';

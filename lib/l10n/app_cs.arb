@@ -2,7 +2,7 @@
   "@@locale": "cs",
   "emptyItemsListInfo1": "Váš nákupní seznam je prázdný.",
   "invitedInToLists": "Seznam {name} byl přidán",
-  "loginToAddList": "Někdo s vámi sdílel seznam {name}. Přihlaste se a zobrazte si ho.",
+  "loginToAddList": "Někdo s vámi sdílel seznam. Přihlaste se a zobrazte si ho.",
   "emptyListInfo1": "Zatím nemáte žádný nákupní seznam.",
   "rename": "Přejmenovat",
   "deleteItemConfirm": "Opravdu chcete tuto položku smazat?",

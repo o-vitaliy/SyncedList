@@ -61,7 +61,7 @@ class AccountActionLink extends ReduxAction<AppState> {
           await lists.addUserList(list.id);
         } catch (e) {
           debugPrint("Couldn't move list ${list.id}: $e");
-          await invites.saveInvite(list.id, list.name);
+          await invites.saveInvite(list.id, listName: list.name);
         }
       }
       // The lists query is per user, so re-run it for the new account.

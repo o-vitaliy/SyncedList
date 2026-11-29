@@ -2,7 +2,7 @@
   "@@locale": "es",
   "emptyItemsListInfo1": "Tu lista de la compra está vacía.",
   "invitedInToLists": "Se ha añadido la lista {name}",
-  "loginToAddList": "Han compartido contigo {name}. Inicia sesión para verla.",
+  "loginToAddList": "Han compartido una lista contigo. Inicia sesión para verla.",
   "emptyListInfo1": "Todavía no tienes ninguna lista de la compra.",
   "rename": "Cambiar nombre",
   "deleteItemConfirm": "¿Seguro que quieres eliminar este producto?",

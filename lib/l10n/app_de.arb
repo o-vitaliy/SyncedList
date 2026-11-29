@@ -2,7 +2,7 @@
   "@@locale": "de",
   "emptyItemsListInfo1": "Deine Einkaufsliste ist leer.",
   "invitedInToLists": "Liste {name} wurde hinzugefügt",
-  "loginToAddList": "{name} wurde mit dir geteilt. Melde dich an, um sie zu sehen.",
+  "loginToAddList": "Eine Liste wurde mit dir geteilt. Melde dich an, um sie zu sehen.",
   "emptyListInfo1": "Du hast noch keine Einkaufsliste.",
   "rename": "Umbenennen",
   "deleteItemConfirm": "Möchtest du diesen Artikel wirklich löschen?",

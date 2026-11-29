@@ -18,9 +18,8 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String loginToAddList(String name) {
-    return '$name seninle paylaşıldı. Görmek için giriş yap.';
-  }
+  String get loginToAddList =>
+      'Seninle bir liste paylaşıldı. Görmek için giriş yap.';
 
   @override
   String get emptyListInfo1 => 'Henüz hiç alışveriş listen yok.';

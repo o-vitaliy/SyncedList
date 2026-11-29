@@ -18,9 +18,8 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String loginToAddList(String name) {
-    return '$name telah dibagikan dengan Anda. Masuk untuk melihatnya.';
-  }
+  String get loginToAddList =>
+      'Sebuah daftar telah dibagikan dengan Anda. Masuk untuk melihatnya.';
 
   @override
   String get emptyListInfo1 => 'Anda belum punya daftar belanja.';

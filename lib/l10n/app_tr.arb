@@ -2,7 +2,7 @@
   "@@locale": "tr",
   "emptyItemsListInfo1": "Alışveriş listen boş.",
   "invitedInToLists": "{name} listesi eklendi",
-  "loginToAddList": "{name} seninle paylaşıldı. Görmek için giriş yap.",
+  "loginToAddList": "Seninle bir liste paylaşıldı. Görmek için giriş yap.",
   "emptyListInfo1": "Henüz hiç alışveriş listen yok.",
   "rename": "Yeniden adlandır",
   "deleteItemConfirm": "Bu ürünü silmek istediğinden emin misin?",

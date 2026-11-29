@@ -18,9 +18,8 @@ class AppLocalizationsFr extends AppLocalizations {
   }
 
   @override
-  String loginToAddList(String name) {
-    return '$name a été partagée avec vous. Connectez-vous pour la voir.';
-  }
+  String get loginToAddList =>
+      'Une liste a été partagée avec vous. Connectez-vous pour la voir.';
 
   @override
   String get emptyListInfo1 => 'Vous n\'avez pas encore de liste de courses.';

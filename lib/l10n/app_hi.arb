@@ -2,7 +2,7 @@
   "@@locale": "hi",
   "emptyItemsListInfo1": "आपकी शॉपिंग लिस्ट खाली है।",
   "invitedInToLists": "{name} लिस्ट जोड़ दी गई है",
-  "loginToAddList": "{name} आपके साथ शेयर की गई है। देखने के लिए लॉग इन करें।",
+  "loginToAddList": "एक सूची आपके साथ शेयर की गई है। देखने के लिए लॉग इन करें।",
   "emptyListInfo1": "आपके पास अभी कोई शॉपिंग लिस्ट नहीं है।",
   "rename": "नाम बदलें",
   "deleteItemConfirm": "क्या आप वाकई यह आइटम हटाना चाहते हैं?",

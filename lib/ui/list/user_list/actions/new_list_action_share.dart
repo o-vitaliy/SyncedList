@@ -11,7 +11,7 @@ class UserListActionShare extends ReduxAction<AppState> {
 
   @override
   Future<AppState?> reduce() async {
-    final link = Deeplink.createLink(item.id, item.name);
+    final link = Deeplink.createLink(item.id);
     await SharePlus.instance.share(ShareParams(uri: link));
     return null;
   }

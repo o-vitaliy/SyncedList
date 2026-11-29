@@ -2,7 +2,7 @@
   "@@locale": "it",
   "emptyItemsListInfo1": "La tua lista della spesa è vuota.",
   "invitedInToLists": "La lista {name} è stata aggiunta",
-  "loginToAddList": "{name} è stata condivisa con te. Accedi per vederla.",
+  "loginToAddList": "Una lista è stata condivisa con te. Accedi per vederla.",
   "emptyListInfo1": "Non hai ancora nessuna lista della spesa.",
   "rename": "Rinomina",
   "deleteItemConfirm": "Vuoi davvero eliminare questo articolo?",

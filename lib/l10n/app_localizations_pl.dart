@@ -18,9 +18,8 @@ class AppLocalizationsPl extends AppLocalizations {
   }
 
   @override
-  String loginToAddList(String name) {
-    return 'Udostępniono Ci listę $name. Zaloguj się, aby ją zobaczyć.';
-  }
+  String get loginToAddList =>
+      'Udostępniono Ci listę. Zaloguj się, aby ją zobaczyć.';
 
   @override
   String get emptyListInfo1 => 'Nie masz jeszcze żadnej listy zakupów.';

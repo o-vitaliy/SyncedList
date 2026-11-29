@@ -15,7 +15,7 @@ class AppState {
   final UserListState? userListState;
   final ItemListState? itemListState;
 
-  final Event<String> loginToViewList;
+  final Event<bool> loginToViewList;
   final Event<List<String>> joinedToList;
 
   final List<ItemSort>? sorts;
@@ -32,7 +32,7 @@ class AppState {
     userListState: null,
     itemListState: null,
     sorts: null,
-    loginToViewList: Event<String>.spent(),
+    loginToViewList: Event<bool>.spent(),
     joinedToList: Event<List<String>>.spent(),
     themeMode: AppThemeMode.system,
     pushPermission: PushPermission.unsupported,
@@ -99,7 +99,7 @@ class AppState {
     LoginState? loginState,
     UserListState? userListState,
     ItemListState? itemListState,
-    Event<String>? loginToViewList,
+    Event<bool>? loginToViewList,
     Event<List<String>>? joinedToList,
     List<ItemSort>? sorts,
     AppThemeMode? themeMode,
@@ -135,7 +135,7 @@ class AppState {
   /// State after sign-out: no user data, but keep device preferences.
   AppState signedOut() => AppState(
     loginState: const LoginState(authorized: false),
-    loginToViewList: Event<String>.spent(),
+    loginToViewList: Event<bool>.spent(),
     joinedToList: Event<List<String>>.spent(),
     sorts: sorts,
     themeMode: themeMode,
@@ -162,7 +162,7 @@ class AppState {
       loginState: map['loginState'] as LoginState,
       userListState: map['userListState'] as UserListState,
       itemListState: map['itemListState'] as ItemListState,
-      loginToViewList: map['loginToViewList'] as Event<String>,
+      loginToViewList: map['loginToViewList'] as Event<bool>,
       joinedToList: map['joinedToList'] as Event<List<String>>,
       sorts: map['sorts'] as List<ItemSort>,
       themeMode: map['themeMode'] as AppThemeMode,
