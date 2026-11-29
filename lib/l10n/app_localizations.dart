@@ -137,8 +137,8 @@ abstract class AppLocalizations {
   /// No description provided for @loginToAddList.
   ///
   /// In en, this message translates to:
-  /// **'{name} has been shared with you. Login to view it.'**
-  String loginToAddList(String name);
+  /// **'A list has been shared with you. Log in to view it.'**
+  String get loginToAddList;
 
   /// No description provided for @emptyListInfo1.
   ///

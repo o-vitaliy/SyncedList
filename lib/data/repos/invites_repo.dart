@@ -29,8 +29,11 @@ class InviteRepos {
     _prefs.setString(_key, encoder.convert(v));
   }
 
-  Future<void> saveInvite(String listId, String listName) async {
+  /// [listName] is only known for lists moved between accounts; a share
+  /// link carries just the id, and the name is read once the list is joined.
+  Future<void> saveInvite(String listId, {String listName = ""}) async {
     final items = (await _getList())
+      ..removeWhere((e) => e.id == listId)
       ..add(UserList(id: listId, name: listName, order: 0, members: []));
     _saveList(items);
   }

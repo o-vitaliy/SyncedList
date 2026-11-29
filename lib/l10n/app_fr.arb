@@ -2,7 +2,7 @@
   "@@locale": "fr",
   "emptyItemsListInfo1": "Votre liste de courses est vide.",
   "invitedInToLists": "La liste {name} a été ajoutée",
-  "loginToAddList": "{name} a été partagée avec vous. Connectez-vous pour la voir.",
+  "loginToAddList": "Une liste a été partagée avec vous. Connectez-vous pour la voir.",
   "emptyListInfo1": "Vous n'avez pas encore de liste de courses.",
   "rename": "Renommer",
   "deleteItemConfirm": "Voulez-vous vraiment supprimer cet article ?",

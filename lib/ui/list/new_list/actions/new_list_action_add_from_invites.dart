@@ -28,7 +28,8 @@ class NewListActionAddFromInvite extends ReduxAction<AppState>
       try {
         await userList.addUserList(item.id);
         await invitesRepos.remove(item.id);
-        names.add(item.name);
+        final name = await _nameOf(userList, item);
+        if (name.isNotEmpty) names.add(name);
         item = await invitesRepos.first();
       } catch (e) {
         debugPrint("$e");
@@ -42,5 +43,18 @@ class NewListActionAddFromInvite extends ReduxAction<AppState>
       return state.copyWith(joinedToList: Event(names));
     }
     return null;
+  }
+
+  /// Share links carry only the list id, so read the name now that the user
+  /// is a member; fall back to the saved one (invites from before that, or
+  /// lists moved between accounts).
+  Future<String> _nameOf(ListsRepo lists, UserList invite) async {
+    try {
+      final list = await lists.getList(invite.id);
+      if (list != null && list.name.isNotEmpty) return list.name;
+    } catch (e) {
+      debugPrint("$e");
+    }
+    return invite.name;
   }
 }

@@ -34,9 +34,8 @@ class LoginScreen extends StatelessWidget {
 }
 
 void _showInvite(BuildContext context, _ViewModel vm) {
-  final listName = vm.loginToViewList.consume();
-  if (listName != null) {
-    defaultToast(AppLocalizations.of(context).loginToAddList(listName));
+  if (vm.loginToViewList.consume() == true) {
+    defaultToast(AppLocalizations.of(context).loginToAddList);
   }
 }
 
@@ -61,7 +60,7 @@ class _ViewModel extends Vm {
   final VoidCallback loginAsAnonymous;
   final VoidCallback loginViaGoogle;
   final VoidCallback loginViaFacebook;
-  final Event<String> loginToViewList;
+  final Event<bool> loginToViewList;
   final bool loggingIn;
 
   _ViewModel({

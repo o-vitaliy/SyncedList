@@ -18,9 +18,8 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String loginToAddList(String name) {
-    return '$name has been shared with you. Login to view it.';
-  }
+  String get loginToAddList =>
+      'A list has been shared with you. Log in to view it.';
 
   @override
   String get emptyListInfo1 => 'You don\'t have any shopping list yet.';

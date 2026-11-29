@@ -15,18 +15,17 @@ class NewListActionFromDeepLink extends ReduxAction<AppState> {
   @override
   Future<AppState?> reduce() async {
     final id = ArgumentError.checkNotNull(params[idKey]);
-    final name = ArgumentError.checkNotNull(params[nameKey]);
 
     final authRepo = GetIt.I.get<AuthRepo>();
     final invitesRepos = GetIt.I.get<InviteRepos>();
 
-    await invitesRepos.saveInvite(id, name);
+    await invitesRepos.saveInvite(id);
     final loggedIn = await authRepo.isAuthorized();
     if (loggedIn) {
       dispatch(NewListActionAddFromInvite());
       return null;
     } else {
-      return state.copyWith(loginToViewList: Event(name));
+      return state.copyWith(loginToViewList: Event(true));
     }
   }
 }

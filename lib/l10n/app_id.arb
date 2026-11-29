@@ -2,7 +2,7 @@
   "@@locale": "id",
   "emptyItemsListInfo1": "Daftar belanja Anda kosong.",
   "invitedInToLists": "Daftar {name} telah ditambahkan",
-  "loginToAddList": "{name} telah dibagikan dengan Anda. Masuk untuk melihatnya.",
+  "loginToAddList": "Sebuah daftar telah dibagikan dengan Anda. Masuk untuk melihatnya.",
   "emptyListInfo1": "Anda belum punya daftar belanja.",
   "rename": "Ganti nama",
   "deleteItemConfirm": "Yakin ingin menghapus barang ini?",

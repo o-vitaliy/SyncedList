@@ -2,7 +2,7 @@
   "@@locale": "pl",
   "emptyItemsListInfo1": "Twoja lista zakupów jest pusta.",
   "invitedInToLists": "Dodano listę {name}",
-  "loginToAddList": "Udostępniono Ci listę {name}. Zaloguj się, aby ją zobaczyć.",
+  "loginToAddList": "Udostępniono Ci listę. Zaloguj się, aby ją zobaczyć.",
   "emptyListInfo1": "Nie masz jeszcze żadnej listy zakupów.",
   "rename": "Zmień nazwę",
   "deleteItemConfirm": "Czy na pewno chcesz usunąć ten produkt?",

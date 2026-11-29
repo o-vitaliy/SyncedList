@@ -4,12 +4,11 @@ import 'package:shopping_list/deeplinks/deeplink.dart';
 import 'package:shopping_list/localization.dart';
 
 void main() {
-  test('share link round-trips list id and name', () {
-    final link = Deeplink.createLink('abc123', 'Groceries & more');
+  test('share link carries only the list id', () {
+    final link = Deeplink.createLink('abc123');
 
     expect(Deeplink.isListLink(link), isTrue);
-    expect(link.queryParameters[idKey], 'abc123');
-    expect(link.queryParameters[nameKey], 'Groceries & more');
+    expect(link.queryParameters, {idKey: 'abc123'});
   });
 
   for (final locale in AppLocalizations.supportedLocales) {
@@ -30,7 +29,7 @@ void main() {
       );
 
       expect(l.invitedInToLists('Milk'), contains('Milk'));
-      expect(l.loginToAddList('Milk'), contains('Milk'));
+      expect(l.loginToAddList, isNotEmpty);
       expect(l.sortAuto, isNotEmpty);
     });
   }

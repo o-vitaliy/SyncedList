@@ -18,9 +18,8 @@ class AppLocalizationsUk extends AppLocalizations {
   }
 
   @override
-  String loginToAddList(String name) {
-    return 'З вами поділилися списком $name. Увійдіть, щоб переглянути його';
-  }
+  String get loginToAddList =>
+      'З вами поділилися списком. Увійдіть, щоб переглянути його.';
 
   @override
   String get emptyListInfo1 => 'У вас ще немає списків покупок';

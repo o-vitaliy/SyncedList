@@ -18,9 +18,8 @@ class AppLocalizationsCs extends AppLocalizations {
   }
 
   @override
-  String loginToAddList(String name) {
-    return 'Někdo s vámi sdílel seznam $name. Přihlaste se a zobrazte si ho.';
-  }
+  String get loginToAddList =>
+      'Někdo s vámi sdílel seznam. Přihlaste se a zobrazte si ho.';
 
   @override
   String get emptyListInfo1 => 'Zatím nemáte žádný nákupní seznam.';

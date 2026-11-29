@@ -18,9 +18,7 @@ class AppLocalizationsJa extends AppLocalizations {
   }
 
   @override
-  String loginToAddList(String name) {
-    return '「$name」が共有されました。表示するにはログインしてください。';
-  }
+  String get loginToAddList => 'リストが共有されました。表示するにはログインしてください。';
 
   @override
   String get emptyListInfo1 => '買い物リストはまだありません。';

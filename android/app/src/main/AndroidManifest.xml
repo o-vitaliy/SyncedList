@@ -40,7 +40,7 @@
             <meta-data
                 android:name="flutter_deeplinking_enabled"
                 android:value="false" />
-            <!-- List-share links: https://syncedlist.web.app/link?id=...&name=... -->
+            <!-- List-share links: https://syncedlist.web.app/link?id=... -->
             <intent-filter android:autoVerify="true">
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />

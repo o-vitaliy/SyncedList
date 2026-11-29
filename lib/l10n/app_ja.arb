@@ -2,7 +2,7 @@
   "@@locale": "ja",
   "emptyItemsListInfo1": "買い物リストは空です。",
   "invitedInToLists": "リスト「{name}」を追加しました",
-  "loginToAddList": "「{name}」が共有されました。表示するにはログインしてください。",
+  "loginToAddList": "リストが共有されました。表示するにはログインしてください。",
   "emptyListInfo1": "買い物リストはまだありません。",
   "rename": "名前を変更",
   "deleteItemConfirm": "このアイテムを削除しますか？",
