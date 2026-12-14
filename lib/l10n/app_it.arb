@@ -62,5 +62,8 @@
   "notificationsBlockedApp": "Le notifiche sono disattivate. Attivale per SyncedList nelle impostazioni del dispositivo.",
   "notificationsIosHomeScreen": "Per ricevere notifiche su iPhone, aggiungi SyncedList alla schermata Home: tocca Condividi, poi Aggiungi alla schermata Home.",
   "moveToList": "Sposta in un'altra lista",
-  "itemMoved": "{item}: spostato nella lista {list}"
+  "itemMoved": "{item}: spostato nella lista {list}",
+  "clearChecked": "Rimuovi spuntati",
+  "checkedCleared": "Articoli spuntati rimossi",
+  "noCheckedItems": "Nessun articolo spuntato"
 }

@@ -23,7 +23,11 @@ class SortActionAuto extends ReduxAction<AppState> {
     }
 
     final sorts = await repo.getList();
-    return state.copyWith(sorts: sorts.toList(growable: true));
+    return state.copyWith(
+      sorts: sorts.toList(growable: true),
+      // A newly picked sort applies right away.
+      itemListState: state.itemListState?.withoutOrderHold(),
+    );
   }
 
   @override

@@ -27,6 +27,13 @@ class ItemsListRepo {
     return _store.deleteItem(listId, id);
   }
 
+  Future<List<String>> checkedItemIds(String listId) =>
+      _store.getCheckedItemIds(listId);
+
+  Future deleteItems(String listId, List<String> ids) async {
+    return _store.deleteItems(listId, ids);
+  }
+
   Future moveItem(String fromListId, String toListId, ShoppingItem item) async {
     return _store.moveItem(fromListId, toListId, item);
   }

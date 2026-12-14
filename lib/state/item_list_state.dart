@@ -6,6 +6,10 @@ class ItemListState {
   final bool loading;
   final List<ShoppingItem> items;
 
+  /// Set for a few seconds after an item is checked: items keep their places
+  /// until it's released. Every check sets a new one, which restarts the wait.
+  final Object? orderHold;
+
   factory ItemListState.initial(UserList list) {
     return ItemListState(loading: true, list: list, items: []);
   }
@@ -16,6 +20,7 @@ class ItemListState {
     required this.list,
     required this.loading,
     required this.items,
+    this.orderHold,
   });
 
   @override
@@ -25,10 +30,12 @@ class ItemListState {
           runtimeType == other.runtimeType &&
           list == other.list &&
           loading == other.loading &&
-          items == other.items);
+          items == other.items &&
+          orderHold == other.orderHold);
 
   @override
-  int get hashCode => list.hashCode ^ loading.hashCode ^ items.hashCode;
+  int get hashCode =>
+      list.hashCode ^ loading.hashCode ^ items.hashCode ^ orderHold.hashCode;
 
   @override
   String toString() {
@@ -36,6 +43,7 @@ class ItemListState {
         ' list: $list,'
         ' loading: $loading,'
         ' items: $items,'
+        ' orderHold: $orderHold,'
         '}';
   }
 
@@ -43,16 +51,27 @@ class ItemListState {
     UserList? list,
     bool? loading,
     List<ShoppingItem>? items,
+    Object? orderHold,
   }) {
     return ItemListState(
       list: list ?? this.list,
       loading: loading ?? this.loading,
       items: items ?? this.items,
+      orderHold: orderHold ?? this.orderHold,
     );
   }
 
+  /// [copyWith] can't set a field to null.
+  ItemListState withoutOrderHold() =>
+      ItemListState(list: list, loading: loading, items: items);
+
   Map<String, dynamic> toMap() {
-    return {'list': list, 'loading': loading, 'items': items};
+    return {
+      'list': list,
+      'loading': loading,
+      'items': items,
+      'orderHold': orderHold,
+    };
   }
 
   factory ItemListState.fromMap(Map<String, dynamic> map) {
@@ -60,6 +79,7 @@ class ItemListState {
       list: map['list'] as UserList,
       loading: map['loading'] as bool,
       items: map['items'] as List<ShoppingItem>,
+      orderHold: map['orderHold'],
     );
   }
 

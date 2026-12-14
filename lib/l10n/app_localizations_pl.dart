@@ -213,4 +213,13 @@ class AppLocalizationsPl extends AppLocalizations {
   String itemMoved(String item, String list) {
     return 'Przeniesiono $item na listę $list';
   }
+
+  @override
+  String get clearChecked => 'Usuń odhaczone';
+
+  @override
+  String get checkedCleared => 'Usunięto odhaczone produkty';
+
+  @override
+  String get noCheckedItems => 'Brak odhaczonych produktów';
 }

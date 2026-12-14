@@ -130,6 +130,28 @@ test("a server-side delete drops the item without a push", () => {
   assert.deepEqual(flush(doc, [A, B]).notify, []);
 });
 
+test("removing a checked item drops it without a push", () => {
+  const checked = { value: "Milk", done: true, updatedBy: A };
+  const change = toChange("1", checked, undefined, A);
+  assert.ok(change);
+
+  // Nothing open: no window, nothing to store.
+  assert.equal(applyChange(emptyDoc(), change, 5), null);
+
+  // Bob was told it's checked off; now it just leaves his running total.
+  const doc = flush(apply(emptyDoc(), { kind: "done", itemId: "1", value: "Milk", done: true, by: A }, 1).doc, [A, B]).doc;
+  const r = apply(doc, change, 20_000);
+  assert.equal(r.scheduleAt, undefined);
+  const f = flush(r.doc, [A, B]);
+  assert.deepEqual(f.notify, []);
+  assert.deepEqual(f.doc.unseen, {});
+
+  // An unchecked item still notifies.
+  assert.deepEqual(toChange("1", { ...checked, done: false }, undefined, A), {
+    kind: "deleted", itemId: "1", value: "Milk", by: A,
+  });
+});
+
 test("people who left the list are dropped", () => {
   const doc = apply(emptyDoc(), { kind: "added", itemId: "1", value: "Milk", by: A }, 1).doc;
   const f = flush({ ...doc, unseen: { gone: { added: { x: { value: "x", at: 0 } }, done: {}, removed: {}, by: [A] } } }, [A, B]);

@@ -1,6 +1,7 @@
 // Push notifications for shared lists.
 //
-// 1. onItemWritten records every add, check-off and removal in notifications/{listId}
+// 1. onItemWritten records every add, check-off and removal (of an
+//    unchecked item) in notifications/{listId}
 //    and, on the first change of a quiet list, queues sendListUpdates to run
 //    10 seconds later (a fixed window: later changes join the same batch).
 // 2. sendListUpdates folds the batch into each member's running total and

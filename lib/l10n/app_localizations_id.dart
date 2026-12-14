@@ -214,4 +214,13 @@ class AppLocalizationsId extends AppLocalizations {
   String itemMoved(String item, String list) {
     return '$item dipindahkan ke daftar $list';
   }
+
+  @override
+  String get clearChecked => 'Hapus yang selesai';
+
+  @override
+  String get checkedCleared => 'Barang yang selesai telah dihapus';
+
+  @override
+  String get noCheckedItems => 'Tidak ada barang yang selesai';
 }

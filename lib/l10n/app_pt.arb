@@ -62,5 +62,8 @@
   "notificationsBlockedApp": "As notificações estão desativadas. Ative-as para o SyncedList nas configurações do dispositivo.",
   "notificationsIosHomeScreen": "Para receber notificações no iPhone, adicione o SyncedList à Tela de Início: toque em Compartilhar e depois em Adicionar à Tela de Início.",
   "moveToList": "Mover para outra lista",
-  "itemMoved": "{item} foi para a lista {list}"
+  "itemMoved": "{item} foi para a lista {list}",
+  "clearChecked": "Limpar marcados",
+  "checkedCleared": "Itens marcados removidos",
+  "noCheckedItems": "Nenhum item marcado"
 }

@@ -214,4 +214,13 @@ class AppLocalizationsHi extends AppLocalizations {
   String itemMoved(String item, String list) {
     return '$item को $list लिस्ट में ले जाया गया';
   }
+
+  @override
+  String get clearChecked => 'पूरे हुए आइटम हटाएं';
+
+  @override
+  String get checkedCleared => 'पूरे हुए आइटम हटा दिए गए';
+
+  @override
+  String get noCheckedItems => 'कोई पूरा हुआ आइटम नहीं है';
 }

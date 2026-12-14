@@ -10,6 +10,7 @@ class UserListsWidget extends StatelessWidget {
   final ItemAction<UserList> share;
   final ItemAction<UserList> delete;
   final ItemAction<UserList> rename;
+  final ItemAction<UserList> clearChecked;
   final ReorderAction reorder;
 
   const UserListsWidget({
@@ -18,6 +19,7 @@ class UserListsWidget extends StatelessWidget {
     required this.share,
     required this.delete,
     required this.rename,
+    required this.clearChecked,
     required this.reorder,
   });
 
@@ -42,6 +44,7 @@ class UserListsWidget extends StatelessWidget {
               share: share,
               delete: delete,
               rename: rename,
+              clearChecked: clearChecked,
             ),
           ),
         );

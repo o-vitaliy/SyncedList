@@ -32,8 +32,21 @@ class ItemListActionChangeList extends ReduxAction<AppState> {
     final itemListState = state.itemListState;
     if (itemListState == null || itemListState.list.id != listId) return null;
 
+    if (itemListState.orderHold != null) {
+      result = _keepPlaces(itemListState.items, result);
+    }
+
     return state.copyWith(
       itemListState: itemListState.copyWith(loading: false, items: result),
     );
+  }
+
+  /// [items] in the places they have in [shown], new ones at the end.
+  static List<ShoppingItem> _keepPlaces(
+    List<ShoppingItem> shown,
+    List<ShoppingItem> items,
+  ) {
+    final rest = {for (final item in items) item.id: item};
+    return [for (final item in shown) ?rest.remove(item.id), ...rest.values];
   }
 }

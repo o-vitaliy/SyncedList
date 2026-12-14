@@ -62,5 +62,8 @@
   "notificationsBlockedApp": "Benachrichtigungen sind aus. Aktiviere sie für SyncedList in den Geräteeinstellungen.",
   "notificationsIosHomeScreen": "Für Benachrichtigungen auf dem iPhone füge SyncedList zum Home-Bildschirm hinzu: Tippe auf Teilen und dann auf Zum Home-Bildschirm.",
   "moveToList": "In andere Liste verschieben",
-  "itemMoved": "{item} wurde in die Liste {list} verschoben"
+  "itemMoved": "{item} wurde in die Liste {list} verschoben",
+  "clearChecked": "Erledigte entfernen",
+  "checkedCleared": "Erledigte Artikel entfernt",
+  "noCheckedItems": "Keine erledigten Artikel"
 }

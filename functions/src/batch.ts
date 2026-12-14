@@ -64,7 +64,7 @@ type ItemData = { value?: unknown; done?: unknown; updatedBy?: unknown };
  * (from the trigger's auth context); `updatedBy`, written by the app, is
  * preferred when present. Writes with neither (server or console edits)
  * can't say who made them, so only their renames and deletes are tracked,
- * without a push. Reorders only touch `order` and are ignored.
+ * without a push, and so are deletes of checked items. Reorders only touch `order` and are ignored.
  */
 export function toChange(
   itemId: string,
@@ -75,7 +75,9 @@ export function toChange(
   if (!after) {
     if (!before) return null;
     const value = typeof before.value === "string" ? before.value : "";
-    return { kind: "deleted", itemId, value, by: authId };
+    // Clearing away a checked item is tidying up, not news: credit nobody, so
+    // it's dropped from the totals without a push.
+    return { kind: "deleted", itemId, value, by: before.done === true ? undefined : authId };
   }
 
   const value = typeof after.value === "string" ? after.value : "";
@@ -169,7 +171,7 @@ export function applyChange(
     case "deleted": {
       const p = next.pending[id];
       if (!change.by || p?.addedBy) {
-        // Nobody to credit, or added and removed within one window: nobody
+        // Nobody to credit (or the item was already checked), or added and removed within one window: nobody
         // needs to hear about it. Drop it from every total.
         let touched = false;
         if (p) delete next.pending[id], (touched = true);
