@@ -487,6 +487,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'To get notifications on iPhone, add SyncedList to your Home Screen: tap Share, then Add to Home Screen.'**
   String get notificationsIosHomeScreen;
+
+  /// No description provided for @moveToList.
+  ///
+  /// In en, this message translates to:
+  /// **'Move to another list'**
+  String get moveToList;
+
+  /// No description provided for @itemMoved.
+  ///
+  /// In en, this message translates to:
+  /// **'{item} moved to {list}'**
+  String itemMoved(String item, String list);
 }
 
 class _AppLocalizationsDelegate

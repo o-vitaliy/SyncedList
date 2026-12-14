@@ -206,4 +206,12 @@ class AppLocalizationsIt extends AppLocalizations {
   @override
   String get notificationsIosHomeScreen =>
       'Per ricevere notifiche su iPhone, aggiungi SyncedList alla schermata Home: tocca Condividi, poi Aggiungi alla schermata Home.';
+
+  @override
+  String get moveToList => 'Sposta in un\'altra lista';
+
+  @override
+  String itemMoved(String item, String list) {
+    return '$item: spostato nella lista $list';
+  }
 }

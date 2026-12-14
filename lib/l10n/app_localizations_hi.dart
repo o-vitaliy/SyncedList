@@ -206,4 +206,12 @@ class AppLocalizationsHi extends AppLocalizations {
   @override
   String get notificationsIosHomeScreen =>
       'iPhone पर सूचनाएँ पाने के लिए SyncedList को होम स्क्रीन पर जोड़ें: शेयर पर टैप करें, फिर होम स्क्रीन में जोड़ें चुनें।';
+
+  @override
+  String get moveToList => 'दूसरी लिस्ट में ले जाएं';
+
+  @override
+  String itemMoved(String item, String list) {
+    return '$item को $list लिस्ट में ले जाया गया';
+  }
 }

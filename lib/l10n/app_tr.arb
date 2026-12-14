@@ -60,5 +60,7 @@
   "notificationsOn": "Bildirimler açık",
   "notificationsBlockedWeb": "Bildirimler engellendi. Tarayıcı ayarlarından bu siteye izin verin.",
   "notificationsBlockedApp": "Bildirimler kapalı. Cihaz ayarlarından SyncedList için açın.",
-  "notificationsIosHomeScreen": "iPhone’da bildirim almak için SyncedList’i Ana Ekran’a ekleyin: Paylaş’a, ardından Ana Ekrana Ekle’ye dokunun."
+  "notificationsIosHomeScreen": "iPhone’da bildirim almak için SyncedList’i Ana Ekran’a ekleyin: Paylaş’a, ardından Ana Ekrana Ekle’ye dokunun.",
+  "moveToList": "Başka listeye taşı",
+  "itemMoved": "{item}, {list} listesine taşındı"
 }

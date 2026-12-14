@@ -205,4 +205,12 @@ class AppLocalizationsPl extends AppLocalizations {
   @override
   String get notificationsIosHomeScreen =>
       'Aby otrzymywać powiadomienia na iPhonie, dodaj SyncedList do ekranu początkowego: stuknij Udostępnij, a potem Do ekranu początkowego.';
+
+  @override
+  String get moveToList => 'Przenieś na inną listę';
+
+  @override
+  String itemMoved(String item, String list) {
+    return 'Przeniesiono $item na listę $list';
+  }
 }

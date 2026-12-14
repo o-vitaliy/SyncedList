@@ -13,11 +13,13 @@ import 'package:shopping_list/ui/widgets/widgets.dart';
 
 import 'actions/item_list_action_delete.dart';
 import 'actions/item_list_action_done.dart';
+import 'actions/item_list_action_move.dart';
 import 'actions/item_list_action_reorder.dart';
 import 'actions/item_list_action_subscribe.dart';
 import 'actions/item_list_action_unsubscribe.dart';
 import 'list_item_empty.dart';
 import 'list_item_list.dart';
+import 'move_item_dialog.dart';
 import 'new_item/new_item_form.dart';
 import 'sort/item_list_sort_widget.dart';
 
@@ -101,6 +103,10 @@ class _ListItemsConnector extends StatelessWidget {
     } else if (vm.items.isEmpty) {
       return const ListItemEmpty();
     } else {
+      final otherLists = [
+        for (final list in vm.userLists)
+          if (list.id != vm.listId) list,
+      ];
       return Column(
         children: [
           _ProgressHeader(done: vm.doneCount, total: vm.items.length),
@@ -109,6 +115,9 @@ class _ListItemsConnector extends StatelessWidget {
               items: vm.items,
               delete: (c, i) => delete(c, i, vm),
               rename: (c, i) => rename(c, vm.listId, i),
+              move: otherLists.isEmpty
+                  ? null
+                  : (c, i) => move(c, i, otherLists, vm),
               onItemChanged: vm.done,
               reorder: vm.reorder,
               reorderEnabled: vm.reorderEnabled,
@@ -124,6 +133,19 @@ class _ListItemsConnector extends StatelessWidget {
     confirmDialog(context, l.deleteItemConfirm, () {
       vm.delete(item);
     });
+  }
+
+  Future<void> move(
+    BuildContext context,
+    ShoppingItem item,
+    List<UserList> lists,
+    _ViewModel vm,
+  ) async {
+    final l = AppLocalizations.of(context);
+    final target = await pickTargetList(context, lists);
+    if (target == null) return;
+    vm.move(item, target);
+    defaultToast(l.itemMoved(item.value, target.name));
   }
 }
 
@@ -200,8 +222,12 @@ class _ViewModel extends Vm {
   final bool loading;
   final String listId;
   final List<ShoppingItem> items;
+
+  /// All the user's lists, this one included.
+  final List<UserList> userLists;
   final int doneCount;
   final Function(ShoppingItem) delete;
+  final Function(ShoppingItem item, UserList target) move;
   final ReorderAction reorder;
   final bool reorderEnabled;
   final Function(ShoppingItem item, bool done) done;
@@ -210,12 +236,16 @@ class _ViewModel extends Vm {
     required this.loading,
     required this.listId,
     required this.items,
+    required this.userLists,
     required this.doneCount,
     required this.done,
     required this.delete,
+    required this.move,
     required this.reorder,
     required this.reorderEnabled,
-  }) : super(equals: [loading, listId, items, doneCount, reorderEnabled]);
+  }) : super(
+         equals: [loading, listId, items, userLists, doneCount, reorderEnabled],
+       );
 
   static _ViewModel fromStore(Store<AppState> store) {
     final state = store.state.itemListState!;
@@ -229,14 +259,20 @@ class _ViewModel extends Vm {
     void delete(ShoppingItem item) =>
         store.dispatch(ItemListActionDelete(item));
 
+    void move(ShoppingItem item, UserList target) => store.dispatch(
+      ItemListActionMove(item, fromListId: listId, toListId: target.id),
+    );
+
     final reorderEnabled = store.state.sorts?.isEmpty ?? false;
     return _ViewModel(
       loading: loading,
       listId: listId,
       items: items,
+      userLists: store.state.userListState?.list ?? const [],
       doneCount: doneCount,
       done: done,
       delete: delete,
+      move: move,
       reorder: reorder,
       reorderEnabled: reorderEnabled,
     );

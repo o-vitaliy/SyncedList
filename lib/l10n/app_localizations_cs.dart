@@ -206,4 +206,12 @@ class AppLocalizationsCs extends AppLocalizations {
   @override
   String get notificationsIosHomeScreen =>
       'Chcete-li dostávat oznámení na iPhonu, přidejte SyncedList na plochu: klepněte na Sdílet a pak na Přidat na plochu.';
+
+  @override
+  String get moveToList => 'Přesunout do jiného seznamu';
+
+  @override
+  String itemMoved(String item, String list) {
+    return 'Položka $item byla přesunuta do seznamu $list';
+  }
 }

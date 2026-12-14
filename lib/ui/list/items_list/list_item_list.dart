@@ -10,6 +10,7 @@ class ListItemList extends StatelessWidget {
   final Function(ShoppingItem, bool) onItemChanged;
   final ItemAction<ShoppingItem> delete;
   final ItemAction<ShoppingItem> rename;
+  final ItemAction<ShoppingItem>? move;
   final ReorderAction reorder;
   final bool reorderEnabled;
 
@@ -18,6 +19,7 @@ class ListItemList extends StatelessWidget {
     required this.items,
     required this.delete,
     required this.rename,
+    required this.move,
     required this.onItemChanged,
     required this.reorder,
     required this.reorderEnabled,
@@ -41,6 +43,7 @@ class ListItemList extends StatelessWidget {
             index,
             delete,
             rename,
+            move,
             onItemChanged,
             reorderEnabled,
           ),

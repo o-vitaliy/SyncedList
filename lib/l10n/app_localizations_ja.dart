@@ -199,4 +199,12 @@ class AppLocalizationsJa extends AppLocalizations {
   @override
   String get notificationsIosHomeScreen =>
       'iPhone で通知を受け取るには、SyncedList をホーム画面に追加してください：共有をタップし、「ホーム画面に追加」を選びます。';
+
+  @override
+  String get moveToList => '別のリストに移動';
+
+  @override
+  String itemMoved(String item, String list) {
+    return '「$item」をリスト「$list」に移動しました';
+  }
 }

@@ -206,4 +206,12 @@ class AppLocalizationsRu extends AppLocalizations {
   @override
   String get notificationsIosHomeScreen =>
       'Чтобы получать уведомления на iPhone, добавьте SyncedList на экран «Домой»: нажмите «Поделиться», затем «На экран „Домой“».';
+
+  @override
+  String get moveToList => 'Переместить в другой список';
+
+  @override
+  String itemMoved(String item, String list) {
+    return '$item — перемещено в список $list';
+  }
 }

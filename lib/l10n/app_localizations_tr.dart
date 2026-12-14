@@ -205,4 +205,12 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get notificationsIosHomeScreen =>
       'iPhone’da bildirim almak için SyncedList’i Ana Ekran’a ekleyin: Paylaş’a, ardından Ana Ekrana Ekle’ye dokunun.';
+
+  @override
+  String get moveToList => 'Başka listeye taşı';
+
+  @override
+  String itemMoved(String item, String list) {
+    return '$item, $list listesine taşındı';
+  }
 }
