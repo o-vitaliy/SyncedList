@@ -205,4 +205,12 @@ class AppLocalizationsUk extends AppLocalizations {
   @override
   String get notificationsIosHomeScreen =>
       'Щоб отримувати сповіщення на iPhone, додайте SyncedList на початковий екран: натисніть «Поділитися», потім «На початковий екран».';
+
+  @override
+  String get moveToList => 'Перемістити до іншого списку';
+
+  @override
+  String itemMoved(String item, String list) {
+    return '$item переміщено до списку $list';
+  }
 }

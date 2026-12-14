@@ -208,4 +208,12 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get notificationsIosHomeScreen =>
       'Pour recevoir des notifications sur iPhone, ajoutez SyncedList à l’écran d’accueil : touchez Partager, puis Sur l’écran d’accueil.';
+
+  @override
+  String get moveToList => 'Déplacer vers une autre liste';
+
+  @override
+  String itemMoved(String item, String list) {
+    return '$item : déplacé vers la liste $list';
+  }
 }

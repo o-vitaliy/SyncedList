@@ -60,5 +60,7 @@
   "notificationsOn": "Las notificaciones están activadas",
   "notificationsBlockedWeb": "Las notificaciones están bloqueadas. Permítelas para este sitio en los ajustes del navegador.",
   "notificationsBlockedApp": "Las notificaciones están desactivadas. Actívalas para SyncedList en los ajustes del dispositivo.",
-  "notificationsIosHomeScreen": "Para recibir notificaciones en el iPhone, añade SyncedList a la pantalla de inicio: toca Compartir y luego Añadir a pantalla de inicio."
+  "notificationsIosHomeScreen": "Para recibir notificaciones en el iPhone, añade SyncedList a la pantalla de inicio: toca Compartir y luego Añadir a pantalla de inicio.",
+  "moveToList": "Mover a otra lista",
+  "itemMoved": "Se ha movido {item} a la lista {list}"
 }

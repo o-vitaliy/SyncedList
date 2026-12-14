@@ -206,4 +206,12 @@ class AppLocalizationsId extends AppLocalizations {
   @override
   String get notificationsIosHomeScreen =>
       'Untuk menerima notifikasi di iPhone, tambahkan SyncedList ke Layar Utama: ketuk Bagikan, lalu Tambah ke Layar Utama.';
+
+  @override
+  String get moveToList => 'Pindahkan ke daftar lain';
+
+  @override
+  String itemMoved(String item, String list) {
+    return '$item dipindahkan ke daftar $list';
+  }
 }

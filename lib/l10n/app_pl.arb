@@ -60,5 +60,7 @@
   "notificationsOn": "Powiadomienia są włączone",
   "notificationsBlockedWeb": "Powiadomienia są zablokowane. Zezwól na nie dla tej witryny w ustawieniach przeglądarki.",
   "notificationsBlockedApp": "Powiadomienia są wyłączone. Włącz je dla SyncedList w ustawieniach urządzenia.",
-  "notificationsIosHomeScreen": "Aby otrzymywać powiadomienia na iPhonie, dodaj SyncedList do ekranu początkowego: stuknij Udostępnij, a potem Do ekranu początkowego."
+  "notificationsIosHomeScreen": "Aby otrzymywać powiadomienia na iPhonie, dodaj SyncedList do ekranu początkowego: stuknij Udostępnij, a potem Do ekranu początkowego.",
+  "moveToList": "Przenieś na inną listę",
+  "itemMoved": "Przeniesiono {item} na listę {list}"
 }

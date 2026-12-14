@@ -45,6 +45,18 @@ class DbItemsStore {
     await doc.delete();
   }
 
+  /// Puts [item] at the end of the other list and removes it from this one,
+  /// in one batch so it can't end up in both lists or neither.
+  Future moveItem(String fromListId, String toListId, ShoppingItem item) async {
+    final from = _store.doc("$_items/$fromListId/$_products/${item.id}");
+    final to = _store.doc("$_items/$toListId/$_products/${item.id}");
+    final moved = item.copyWith(order: DateTime.now().millisecondsSinceEpoch);
+    final batch = _store.batch()
+      ..set(to, <String, dynamic>{...moved.toMap(), ..._author})
+      ..delete(from);
+    await batch.commit();
+  }
+
   Future doneItem(String listId, String itemId, bool done) async {
     final doc = _store.doc("$_items/$listId/$_products/$itemId");
     await doc.update(<String, dynamic>{"done": done, ..._author});

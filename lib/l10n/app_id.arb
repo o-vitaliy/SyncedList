@@ -60,5 +60,7 @@
   "notificationsOn": "Notifikasi aktif",
   "notificationsBlockedWeb": "Notifikasi diblokir. Izinkan untuk situs ini di pengaturan browser.",
   "notificationsBlockedApp": "Notifikasi nonaktif. Aktifkan untuk SyncedList di pengaturan perangkat.",
-  "notificationsIosHomeScreen": "Untuk menerima notifikasi di iPhone, tambahkan SyncedList ke Layar Utama: ketuk Bagikan, lalu Tambah ke Layar Utama."
+  "notificationsIosHomeScreen": "Untuk menerima notifikasi di iPhone, tambahkan SyncedList ke Layar Utama: ketuk Bagikan, lalu Tambah ke Layar Utama.",
+  "moveToList": "Pindahkan ke daftar lain",
+  "itemMoved": "{item} dipindahkan ke daftar {list}"
 }

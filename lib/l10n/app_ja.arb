@@ -60,5 +60,7 @@
   "notificationsOn": "通知はオンです",
   "notificationsBlockedWeb": "通知がブロックされています。ブラウザの設定でこのサイトの通知を許可してください。",
   "notificationsBlockedApp": "通知はオフです。デバイスの設定で SyncedList の通知をオンにしてください。",
-  "notificationsIosHomeScreen": "iPhone で通知を受け取るには、SyncedList をホーム画面に追加してください：共有をタップし、「ホーム画面に追加」を選びます。"
+  "notificationsIosHomeScreen": "iPhone で通知を受け取るには、SyncedList をホーム画面に追加してください：共有をタップし、「ホーム画面に追加」を選びます。",
+  "moveToList": "別のリストに移動",
+  "itemMoved": "「{item}」をリスト「{list}」に移動しました"
 }

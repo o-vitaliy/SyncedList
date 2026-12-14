@@ -105,7 +105,13 @@ PopupMenuItem<VoidCallback> menuAction(
       children: [
         Icon(icon, color: color, size: 20),
         const SizedBox(width: 12),
-        Text(label, style: color == null ? null : TextStyle(color: color)),
+        // Long labels wrap instead of overflowing the menu's maximum width.
+        Flexible(
+          child: Text(
+            label,
+            style: color == null ? null : TextStyle(color: color),
+          ),
+        ),
       ],
     ),
   );

@@ -27,6 +27,10 @@ class ItemsListRepo {
     return _store.deleteItem(listId, id);
   }
 
+  Future moveItem(String fromListId, String toListId, ShoppingItem item) async {
+    return _store.moveItem(fromListId, toListId, item);
+  }
+
   void subscribeItems(String id, Function(List<ShoppingItem>) callback) {
     unsubscribeItems();
     _subscription = _store.getItems(id).listen((event) => callback(event));

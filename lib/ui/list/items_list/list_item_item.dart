@@ -10,6 +10,9 @@ class ListItemItem extends StatelessWidget {
   final int index;
   final ItemAction<ShoppingItem> delete;
   final ItemAction<ShoppingItem> rename;
+
+  /// Null when there is no other list to move the item to.
+  final ItemAction<ShoppingItem>? move;
   final Function(ShoppingItem, bool) onItemChanged;
   final bool reorderEnabled;
 
@@ -18,6 +21,7 @@ class ListItemItem extends StatelessWidget {
     this.index,
     this.delete,
     this.rename,
+    this.move,
     this.onItemChanged,
     this.reorderEnabled, {
     super.key,
@@ -68,6 +72,12 @@ class ListItemItem extends StatelessWidget {
                     l.rename,
                     () => rename(context, item),
                   ),
+                  if (move case final move?)
+                    menuAction(
+                      Icons.drive_file_move_outlined,
+                      l.moveToList,
+                      () => move(context, item),
+                    ),
                   menuAction(
                     Icons.delete_outline,
                     l.delete,
