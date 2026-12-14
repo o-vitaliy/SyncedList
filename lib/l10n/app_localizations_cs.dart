@@ -214,4 +214,13 @@ class AppLocalizationsCs extends AppLocalizations {
   String itemMoved(String item, String list) {
     return 'Položka $item byla přesunuta do seznamu $list';
   }
+
+  @override
+  String get clearChecked => 'Odebrat odškrtnuté';
+
+  @override
+  String get checkedCleared => 'Odškrtnuté položky odebrány';
+
+  @override
+  String get noCheckedItems => 'Žádné odškrtnuté položky';
 }

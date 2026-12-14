@@ -62,5 +62,8 @@
   "notificationsBlockedApp": "Powiadomienia są wyłączone. Włącz je dla SyncedList w ustawieniach urządzenia.",
   "notificationsIosHomeScreen": "Aby otrzymywać powiadomienia na iPhonie, dodaj SyncedList do ekranu początkowego: stuknij Udostępnij, a potem Do ekranu początkowego.",
   "moveToList": "Przenieś na inną listę",
-  "itemMoved": "Przeniesiono {item} na listę {list}"
+  "itemMoved": "Przeniesiono {item} na listę {list}",
+  "clearChecked": "Usuń odhaczone",
+  "checkedCleared": "Usunięto odhaczone produkty",
+  "noCheckedItems": "Brak odhaczonych produktów"
 }

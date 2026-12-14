@@ -62,5 +62,8 @@
   "notificationsBlockedApp": "Notifikasi nonaktif. Aktifkan untuk SyncedList di pengaturan perangkat.",
   "notificationsIosHomeScreen": "Untuk menerima notifikasi di iPhone, tambahkan SyncedList ke Layar Utama: ketuk Bagikan, lalu Tambah ke Layar Utama.",
   "moveToList": "Pindahkan ke daftar lain",
-  "itemMoved": "{item} dipindahkan ke daftar {list}"
+  "itemMoved": "{item} dipindahkan ke daftar {list}",
+  "clearChecked": "Hapus yang selesai",
+  "checkedCleared": "Barang yang selesai telah dihapus",
+  "noCheckedItems": "Tidak ada barang yang selesai"
 }

@@ -213,4 +213,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String itemMoved(String item, String list) {
     return '$item moved to $list';
   }
+
+  @override
+  String get clearChecked => 'Clear checked items';
+
+  @override
+  String get checkedCleared => 'Checked items cleared';
+
+  @override
+  String get noCheckedItems => 'No checked items';
 }

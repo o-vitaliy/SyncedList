@@ -214,4 +214,13 @@ class AppLocalizationsIt extends AppLocalizations {
   String itemMoved(String item, String list) {
     return '$item: spostato nella lista $list';
   }
+
+  @override
+  String get clearChecked => 'Rimuovi spuntati';
+
+  @override
+  String get checkedCleared => 'Articoli spuntati rimossi';
+
+  @override
+  String get noCheckedItems => 'Nessun articolo spuntato';
 }

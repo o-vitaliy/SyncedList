@@ -62,5 +62,8 @@
   "notificationsBlockedApp": "सूचनाएँ बंद हैं। डिवाइस सेटिंग में SyncedList के लिए इन्हें चालू करें।",
   "notificationsIosHomeScreen": "iPhone पर सूचनाएँ पाने के लिए SyncedList को होम स्क्रीन पर जोड़ें: शेयर पर टैप करें, फिर होम स्क्रीन में जोड़ें चुनें।",
   "moveToList": "दूसरी लिस्ट में ले जाएं",
-  "itemMoved": "{item} को {list} लिस्ट में ले जाया गया"
+  "itemMoved": "{item} को {list} लिस्ट में ले जाया गया",
+  "clearChecked": "पूरे हुए आइटम हटाएं",
+  "checkedCleared": "पूरे हुए आइटम हटा दिए गए",
+  "noCheckedItems": "कोई पूरा हुआ आइटम नहीं है"
 }

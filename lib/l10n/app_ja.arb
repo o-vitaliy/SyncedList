@@ -62,5 +62,8 @@
   "notificationsBlockedApp": "通知はオフです。デバイスの設定で SyncedList の通知をオンにしてください。",
   "notificationsIosHomeScreen": "iPhone で通知を受け取るには、SyncedList をホーム画面に追加してください：共有をタップし、「ホーム画面に追加」を選びます。",
   "moveToList": "別のリストに移動",
-  "itemMoved": "「{item}」をリスト「{list}」に移動しました"
+  "itemMoved": "「{item}」をリスト「{list}」に移動しました",
+  "clearChecked": "購入済みを一括削除",
+  "checkedCleared": "購入済みのアイテムを削除しました",
+  "noCheckedItems": "購入済みのアイテムはありません"
 }

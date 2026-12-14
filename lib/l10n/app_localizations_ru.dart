@@ -214,4 +214,13 @@ class AppLocalizationsRu extends AppLocalizations {
   String itemMoved(String item, String list) {
     return '$item — перемещено в список $list';
   }
+
+  @override
+  String get clearChecked => 'Убрать отмеченное';
+
+  @override
+  String get checkedCleared => 'Отмеченное убрано';
+
+  @override
+  String get noCheckedItems => 'Нет отмеченных товаров';
 }

@@ -216,4 +216,13 @@ class AppLocalizationsPt extends AppLocalizations {
   String itemMoved(String item, String list) {
     return '$item foi para a lista $list';
   }
+
+  @override
+  String get clearChecked => 'Limpar marcados';
+
+  @override
+  String get checkedCleared => 'Itens marcados removidos';
+
+  @override
+  String get noCheckedItems => 'Nenhum item marcado';
 }

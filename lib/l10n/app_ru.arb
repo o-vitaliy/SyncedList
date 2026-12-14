@@ -62,5 +62,8 @@
   "notificationsBlockedApp": "Уведомления выключены. Включите их для SyncedList в настройках устройства.",
   "notificationsIosHomeScreen": "Чтобы получать уведомления на iPhone, добавьте SyncedList на экран «Домой»: нажмите «Поделиться», затем «На экран „Домой“».",
   "moveToList": "Переместить в другой список",
-  "itemMoved": "{item} — перемещено в список {list}"
+  "itemMoved": "{item} — перемещено в список {list}",
+  "clearChecked": "Убрать отмеченное",
+  "checkedCleared": "Отмеченное убрано",
+  "noCheckedItems": "Нет отмеченных товаров"
 }

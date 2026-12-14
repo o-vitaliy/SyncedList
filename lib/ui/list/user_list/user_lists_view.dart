@@ -9,6 +9,7 @@ import 'package:shopping_list/ui/push/push_banner.dart';
 import 'package:shopping_list/ui/widgets/dialogs.dart';
 import 'package:shopping_list/ui/widgets/widgets.dart';
 
+import 'actions/new_list_action_clear_checked.dart';
 import 'actions/new_list_action_delete.dart';
 import 'actions/new_list_action_init.dart';
 import 'actions/new_list_action_reorder.dart';
@@ -71,6 +72,7 @@ class UserListsView extends StatelessWidget {
       delete: (c, i) => _delete(c, i, vm),
       share: (c, i) => _share(c, i, vm),
       rename: rename,
+      clearChecked: (c, i) => _clearChecked(c, i, vm),
       reorder: (i, o, n) => vm.reorder(o, n),
     );
   }
@@ -89,6 +91,14 @@ class UserListsView extends StatelessWidget {
 
   void _share(BuildContext context, UserList item, _ViewModel vm) {
     vm.share(item);
+  }
+
+  void _clearChecked(BuildContext context, UserList item, _ViewModel vm) {
+    final l = AppLocalizations.of(context);
+    vm.clearChecked(
+      item,
+      (count) => defaultToast(count == 0 ? l.noCheckedItems : l.checkedCleared),
+    );
   }
 
   void _delete(BuildContext context, UserList item, _ViewModel vm) {
@@ -129,6 +139,7 @@ class _ViewModel extends Vm {
   final List<UserList> items;
   final Function(UserList) share;
   final Function(UserList) delete;
+  final Function(UserList, void Function(int count) onCleared) clearChecked;
   final Function(int oldPosition, int newPosition) reorder;
   final Event<List<String>> inviteEvent;
 
@@ -137,6 +148,7 @@ class _ViewModel extends Vm {
     required this.items,
     required this.share,
     required this.delete,
+    required this.clearChecked,
     required this.reorder,
     required this.inviteEvent,
   }) : super(equals: [loading, items, inviteEvent]);
@@ -146,6 +158,8 @@ class _ViewModel extends Vm {
     final items = store.state.userListState?.list ?? [];
     void share(UserList item) => store.dispatch(UserListActionShare(item));
     void delete(UserList item) => store.dispatch(UserListActionDelete(item));
+    void clearChecked(UserList item, void Function(int) onCleared) =>
+        store.dispatch(UserListActionClearChecked(item, onCleared: onCleared));
 
     void reorder(int oldPosition, int newPosition) =>
         store.dispatch(UserListActionReorder(oldPosition, newPosition));
@@ -154,6 +168,7 @@ class _ViewModel extends Vm {
       items: items,
       share: share,
       delete: delete,
+      clearChecked: clearChecked,
       reorder: reorder,
       inviteEvent: store.state.joinedToList,
     );

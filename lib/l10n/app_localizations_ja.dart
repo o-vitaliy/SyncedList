@@ -207,4 +207,13 @@ class AppLocalizationsJa extends AppLocalizations {
   String itemMoved(String item, String list) {
     return '「$item」をリスト「$list」に移動しました';
   }
+
+  @override
+  String get clearChecked => '購入済みを一括削除';
+
+  @override
+  String get checkedCleared => '購入済みのアイテムを削除しました';
+
+  @override
+  String get noCheckedItems => '購入済みのアイテムはありません';
 }

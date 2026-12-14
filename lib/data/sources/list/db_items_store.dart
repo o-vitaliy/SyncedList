@@ -1,4 +1,5 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:collection/collection.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:shopping_list/data/entities/new_shopping_item.dart';
 import 'package:shopping_list/data/entities/shopping_item.dart';
@@ -43,6 +44,29 @@ class DbItemsStore {
   Future deleteItem(String listId, String itemId) async {
     final doc = _store.doc("$_items/$listId/$_products/$itemId");
     await doc.delete();
+  }
+
+  /// One-off read of the checked items' ids; from the cache while offline.
+  Future<List<String>> getCheckedItemIds(String listId) async {
+    final snapshot = await _store
+        .collection("$_items/$listId/$_products")
+        .where("done", isEqualTo: true)
+        .get();
+    return [for (final doc in snapshot.docs) doc.id];
+  }
+
+  Future deleteItems(String listId, List<String> ids) async {
+    // A Firestore batch holds at most 500 writes.
+    await Future.wait([
+      for (final chunk in ids.slices(500))
+        () {
+          final batch = _store.batch();
+          for (final id in chunk) {
+            batch.delete(_store.doc("$_items/$listId/$_products/$id"));
+          }
+          return batch.commit();
+        }(),
+    ]);
   }
 
   /// Puts [item] at the end of the other list and removes it from this one,

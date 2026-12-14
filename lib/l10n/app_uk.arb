@@ -62,5 +62,8 @@
   "notificationsBlockedApp": "Сповіщення вимкнено. Увімкніть їх для SyncedList у налаштуваннях пристрою.",
   "notificationsIosHomeScreen": "Щоб отримувати сповіщення на iPhone, додайте SyncedList на початковий екран: натисніть «Поділитися», потім «На початковий екран».",
   "moveToList": "Перемістити до іншого списку",
-  "itemMoved": "{item} переміщено до списку {list}"
+  "itemMoved": "{item} переміщено до списку {list}",
+  "clearChecked": "Прибрати позначене",
+  "checkedCleared": "Позначене прибрано",
+  "noCheckedItems": "Немає позначених товарів"
 }

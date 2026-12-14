@@ -62,5 +62,8 @@
   "notificationsBlockedApp": "Les notifications sont désactivées. Activez-les pour SyncedList dans les réglages de l’appareil.",
   "notificationsIosHomeScreen": "Pour recevoir des notifications sur iPhone, ajoutez SyncedList à l’écran d’accueil : touchez Partager, puis Sur l’écran d’accueil.",
   "moveToList": "Déplacer vers une autre liste",
-  "itemMoved": "{item} : déplacé vers la liste {list}"
+  "itemMoved": "{item} : déplacé vers la liste {list}",
+  "clearChecked": "Retirer les articles cochés",
+  "checkedCleared": "Articles cochés retirés",
+  "noCheckedItems": "Aucun article coché"
 }

@@ -13,6 +13,7 @@ class UserListItemWidget extends StatelessWidget {
   final ItemAction<UserList> share;
   final ItemAction<UserList> delete;
   final ItemAction<UserList> rename;
+  final ItemAction<UserList> clearChecked;
 
   const UserListItemWidget({
     super.key,
@@ -21,6 +22,7 @@ class UserListItemWidget extends StatelessWidget {
     required this.share,
     required this.delete,
     required this.rename,
+    required this.clearChecked,
   });
 
   @override
@@ -81,6 +83,11 @@ class UserListItemWidget extends StatelessWidget {
                   Icons.edit_outlined,
                   l.rename,
                   () => rename(context, item),
+                ),
+                menuAction(
+                  Icons.playlist_remove,
+                  l.clearChecked,
+                  () => clearChecked(context, item),
                 ),
                 menuAction(
                   Icons.delete_outline,

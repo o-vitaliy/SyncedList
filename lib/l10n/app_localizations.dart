@@ -499,6 +499,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{item} moved to {list}'**
   String itemMoved(String item, String list);
+
+  /// No description provided for @clearChecked.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear checked items'**
+  String get clearChecked;
+
+  /// No description provided for @checkedCleared.
+  ///
+  /// In en, this message translates to:
+  /// **'Checked items cleared'**
+  String get checkedCleared;
+
+  /// No description provided for @noCheckedItems.
+  ///
+  /// In en, this message translates to:
+  /// **'No checked items'**
+  String get noCheckedItems;
 }
 
 class _AppLocalizationsDelegate
